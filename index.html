@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synergy Crude, LLC | Crude Oil Marketing — Yoakum, TX</title>
+<meta name="description" content="Synergy Crude, LLC — trusted crude oil marketing and purchasing in South Texas. Synergy Transfer provides reliable crude oil transportation services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --red:#C41E24;
+  --red-dark:#9E181D;
+  --red-light:#E8353B;
+  --black:#1A1A1A;
+  --gray-900:#2D2D2D;
+  --gray-700:#555;
+  --gray-500:#888;
+  --gray-300:#CCC;
+  --gray-100:#F5F5F5;
+  --white:#FFF;
+  --font-sans:'Inter',system-ui,-apple-system,sans-serif;
+  --font-serif:'Libre Baskerville',Georgia,serif;
+  --max-w:1140px;
+  --nav-h:72px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font-sans);color:var(--black);line-height:1.6;background:var(--white);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+
+/* ── NAV ── */
+.nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);background:var(--white);border-bottom:1px solid #E8E8E8;z-index:100;display:flex;align-items:center}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;width:100%}
+.nav-brand{display:flex;align-items:center;gap:10px}
+.nav-logo{width:38px;height:38px}
+.nav-name{font-weight:700;font-size:17px;color:var(--black);letter-spacing:-.3px}
+.nav-name span{color:var(--red);font-weight:700}
+.nav-links{display:flex;align-items:center;gap:32px;list-style:none}
+.nav-links a{font-size:14px;font-weight:500;color:var(--gray-700);transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--red)}
+.nav-links .nav-cta{background:var(--red);color:var(--white);padding:9px 20px;border-radius:6px;font-weight:600;font-size:13px;letter-spacing:.3px;transition:background .2s}
+.nav-links .nav-cta:hover{background:var(--red-dark)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none}
+.hamburger span{width:22px;height:2px;background:var(--black);transition:.3s}
+.mobile-menu{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:var(--white);border-bottom:1px solid #E8E8E8;padding:16px 24px;z-index:99}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:12px 0;font-size:15px;font-weight:500;color:var(--gray-700);border-bottom:1px solid var(--gray-100)}
+.mobile-menu a:last-child{border:none}
+.mobile-menu a:hover{color:var(--red)}
+
+/* ── TAB SYSTEM ── */
+.page{display:none}
+.page.active{display:block}
+
+/* ── HERO ── */
+.hero{padding:140px 0 80px;background:linear-gradient(165deg,#FDF6F6 0%,var(--white) 50%,#F9F9F9 100%);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-120px;right:-80px;width:400px;height:400px;background:radial-gradient(circle,rgba(196,30,36,.06) 0%,transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(196,30,36,.08);color:var(--red);font-size:12px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;padding:6px 14px;border-radius:20px;margin-bottom:20px}
+.hero-tag svg{width:14px;height:14px}
+.hero h1{font-family:var(--font-serif);font-size:46px;line-height:1.15;color:var(--black);margin-bottom:20px;letter-spacing:-.5px}
+.hero h1 span{color:var(--red)}
+.hero-sub{font-size:17px;color:var(--gray-700);line-height:1.7;margin-bottom:36px;max-width:480px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;border:none;letter-spacing:.2px}
+.btn-primary{background:var(--red);color:var(--white)}
+.btn-primary:hover{background:var(--red-dark);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--black);border:1.5px solid #D4D4D4}
+.btn-outline:hover{border-color:var(--red);color:var(--red)}
+.hero-visual{position:relative}
+.hero-card{background:var(--white);border-radius:12px;padding:40px 36px;box-shadow:0 1px 3px rgba(0,0,0,.06),0 20px 60px rgba(0,0,0,.06);border:1px solid #EEE}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.stat{text-align:center;padding:20px 0}
+.stat-num{font-size:36px;font-weight:700;color:var(--red);letter-spacing:-1px;line-height:1}
+.stat-label{font-size:12px;color:var(--gray-500);margin-top:6px;text-transform:uppercase;letter-spacing:.8px;font-weight:500}
+.stat+.stat{border-left:1px solid #EEE}
+.stat:nth-child(3),.stat:nth-child(4){border-top:1px solid #EEE;padding-top:28px}
+.stat:nth-child(3){border-left:none}
+
+/* ── SERVICES / ABOUT ── */
+.section{padding:80px 0}
+.section-alt{background:var(--gray-100)}
+.section-head{text-align:center;max-width:600px;margin:0 auto 50px}
+.section-head h2{font-family:var(--font-serif);font-size:32px;color:var(--black);margin-bottom:12px;letter-spacing:-.3px}
+.section-head p{font-size:15px;color:var(--gray-700);line-height:1.7}
+.section-head .line{width:40px;height:3px;background:var(--red);margin:0 auto 18px;border-radius:2px}
+
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service-card{background:var(--white);border:1px solid #E8E8E8;border-radius:10px;padding:32px 28px;transition:all .25s}
+.service-card:hover{border-color:var(--red);box-shadow:0 8px 30px rgba(196,30,36,.08);transform:translateY(-3px)}
+.service-icon{width:48px;height:48px;background:rgba(196,30,36,.07);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.service-icon svg{width:24px;height:24px;color:var(--red)}
+.service-card h3{font-size:17px;font-weight:600;margin-bottom:10px;color:var(--black)}
+.service-card p{font-size:14px;color:var(--gray-700);line-height:1.65}
+
+/* ── WHY US ── */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.why-list{display:flex;flex-direction:column;gap:24px}
+.why-item{display:flex;gap:16px;align-items:flex-start}
+.why-num{flex-shrink:0;width:36px;height:36px;background:var(--red);color:var(--white);border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.why-item h4{font-size:16px;font-weight:600;margin-bottom:4px}
+.why-item p{font-size:14px;color:var(--gray-700);line-height:1.6}
+.why-img{background:linear-gradient(135deg,var(--gray-100),#EDE9E6);border-radius:12px;padding:48px;display:flex;flex-direction:column;gap:20px;border:1px solid #E8E8E8}
+.why-img-stat{display:flex;align-items:center;gap:14px;padding:16px 20px;background:var(--white);border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.why-img-stat .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.why-img-stat span{font-size:14px;font-weight:500}
+
+/* ── CTA BANNER ── */
+.cta-banner{background:var(--black);padding:64px 0;text-align:center;position:relative;overflow:hidden}
+.cta-banner::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg,rgba(196,30,36,.12) 0%,transparent 50%);pointer-events:none}
+.cta-banner h2{font-family:var(--font-serif);font-size:30px;color:var(--white);margin-bottom:12px;position:relative}
+.cta-banner p{font-size:15px;color:rgba(255,255,255,.65);margin-bottom:28px;position:relative}
+.cta-banner .btn-primary{position:relative}
+
+/* ── CONTACT ── */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact-info h3{font-family:var(--font-serif);font-size:24px;margin-bottom:20px}
+.contact-row{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px}
+.contact-row svg{width:20px;height:20px;color:var(--red);flex-shrink:0;margin-top:2px}
+.contact-row .label{font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--gray-500);font-weight:500;margin-bottom:2px}
+.contact-row .value{font-size:15px;color:var(--black);font-weight:500}
+.contact-row a.value:hover{color:var(--red)}
+.contact-form{background:var(--gray-100);border-radius:12px;padding:36px;border:1px solid #E8E8E8}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-size:13px;font-weight:500;margin-bottom:6px;color:var(--gray-700)}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:11px 14px;border:1px solid #D4D4D4;border-radius:6px;font-size:14px;font-family:var(--font-sans);background:var(--white);transition:border-color .2s;color:var(--black)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--red)}
+.form-group textarea{resize:vertical;min-height:100px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-submit{width:100%;padding:13px;background:var(--red);color:var(--white);border:none;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;font-family:var(--font-sans);transition:background .2s;letter-spacing:.3px}
+.form-submit:hover{background:var(--red-dark)}
+
+/* ── FOOTER ── */
+.footer{background:var(--black);color:rgba(255,255,255,.5);padding:48px 0 32px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:36px}
+.footer-brand{font-weight:700;font-size:17px;color:var(--white);margin-bottom:12px}
+.footer-brand span{color:var(--red)}
+.footer-desc{font-size:13px;line-height:1.65;max-width:320px}
+.footer h4{color:var(--white);font-size:13px;text-transform:uppercase;letter-spacing:1px;margin-bottom:16px}
+.footer-links{list-style:none}
+.footer-links li{margin-bottom:8px}
+.footer-links a{font-size:13px;transition:color .2s}
+.footer-links a:hover{color:var(--white)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;display:flex;justify-content:space-between;font-size:12px}
+
+/* ══════════════════════════════════════════════
+   SYNERGY TRANSFER PAGE
+   ══════════════════════════════════════════════ */
+.transfer-hero{padding:130px 0 60px;background:linear-gradient(165deg,#F7F7F7 0%,var(--white) 100%)}
+.transfer-hero h1{font-family:var(--font-serif);font-size:42px;color:var(--black);margin-bottom:14px;letter-spacing:-.5px}
+.transfer-hero h1 span{color:var(--red)}
+.transfer-hero p{font-size:17px;color:var(--gray-700);max-width:600px;line-height:1.7;margin-bottom:30px}
+.transfer-features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.t-feature{display:flex;gap:14px;align-items:flex-start;padding:24px;background:var(--white);border:1px solid #E8E8E8;border-radius:10px}
+.t-feature-icon{width:40px;height:40px;background:rgba(196,30,36,.07);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.t-feature-icon svg{width:20px;height:20px;color:var(--red)}
+.t-feature h4{font-size:15px;font-weight:600;margin-bottom:4px}
+.t-feature p{font-size:13px;color:var(--gray-700);line-height:1.55}
+
+/* ── APPLICATION FORM ── */
+.app-section{padding:60px 0 80px}
+.app-container{max-width:800px;margin:0 auto}
+.app-header{text-align:center;margin-bottom:40px}
+.app-header h2{font-family:var(--font-serif);font-size:28px;margin-bottom:10px}
+.app-header p{font-size:14px;color:var(--gray-700);line-height:1.6;max-width:560px;margin:0 auto}
+.app-notice{background:rgba(196,30,36,.05);border:1px solid rgba(196,30,36,.15);border-radius:8px;padding:16px 20px;margin-bottom:32px;font-size:13px;color:var(--gray-700);line-height:1.6}
+.app-notice strong{color:var(--red)}
+.app-form fieldset{border:none;margin-bottom:32px;padding:0}
+.app-form legend{font-size:16px;font-weight:700;color:var(--black);padding-bottom:12px;border-bottom:2px solid var(--red);margin-bottom:20px;width:100%;display:block}
+.app-form .form-group{margin-bottom:14px}
+.app-form .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.app-form .form-row-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.radio-group{display:flex;gap:20px;padding:8px 0}
+.radio-group label{display:flex;align-items:center;gap:6px;font-size:14px;cursor:pointer;font-weight:400;color:var(--black)}
+.radio-group input[type="radio"],.radio-group input[type="checkbox"]{accent-color:var(--red);width:16px;height:16px}
+.check-group{display:flex;flex-wrap:wrap;gap:16px;padding:8px 0}
+.check-group label{display:flex;align-items:center;gap:6px;font-size:14px;cursor:pointer;font-weight:400}
+.check-group input[type="checkbox"]{accent-color:var(--red);width:16px;height:16px}
+.emp-block{background:var(--gray-100);border:1px solid #E8E8E8;border-radius:8px;padding:20px;margin-bottom:16px}
+.emp-block h4{font-size:14px;font-weight:600;margin-bottom:12px;color:var(--gray-700)}
+.ref-block{background:var(--gray-100);border:1px solid #E8E8E8;border-radius:8px;padding:20px;margin-bottom:12px}
+.ref-block h4{font-size:13px;font-weight:600;margin-bottom:12px;color:var(--gray-500);text-transform:uppercase;letter-spacing:.5px}
+.app-consent{background:var(--gray-100);border:1px solid #E8E8E8;border-radius:8px;padding:20px;margin-bottom:24px;font-size:13px;color:var(--gray-700);line-height:1.65}
+.app-consent label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.app-consent input[type="checkbox"]{margin-top:3px;accent-color:var(--red);width:16px;height:16px;flex-shrink:0}
+.app-submit{display:block;width:100%;padding:15px;background:var(--red);color:var(--white);border:none;border-radius:8px;font-size:15px;font-weight:600;cursor:pointer;font-family:var(--font-sans);transition:background .2s;letter-spacing:.3px}
+.app-submit:hover{background:var(--red-dark)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .hero-grid,.why-grid,.contact-grid,.footer-grid{grid-template-columns:1fr}
+  .hero{padding:120px 0 60px}
+  .hero h1{font-size:34px}
+  .hero-visual{order:-1}
+  .services-grid,.transfer-features{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .hero h1{font-size:28px}
+  .services-grid,.transfer-features{grid-template-columns:1fr}
+  .form-row,.app-form .form-row,.app-form .form-row-3{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:1px solid #EEE}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:8px}
+  .hero-actions{flex-direction:column}
+  .btn{justify-content:center}
+  .transfer-hero h1{font-size:30px}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="#" class="nav-brand" onclick="showPage('crude');return false">
+      <svg class="nav-logo" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M19 2C19 2 10 14 10 22a9 9 0 0018 0C28 14 19 2 19 2z" fill="#C41E24"/>
+        <path d="M19 10c0 0-4.5 6-4.5 10a4.5 4.5 0 009 0c0-4-4.5-10-4.5-10z" fill="#E8353B" opacity=".5"/>
+      </svg>
+      <span class="nav-name"><span>Synergy</span> Crude</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home" class="active" onclick="showPage('crude')">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#transfer" onclick="showPage('transfer')">Synergy Transfer</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="showPage('crude');closeMenu()">Home</a>
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#transfer" onclick="showPage('transfer');closeMenu()">Synergy Transfer</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="#contact" onclick="closeMenu()">Get a Quote</a>
+</div>
+
+<!-- ═══════════════════════════════════════
+     PAGE 1: SYNERGY CRUDE
+     ═══════════════════════════════════════ -->
+<div class="page active" id="page-crude">
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Established Crude Oil Marketing
+        </div>
+        <h1>Reliable <span>Crude Oil</span> Marketing in South Texas</h1>
+        <p class="hero-sub">Synergy Crude, LLC provides dependable crude oil purchasing and marketing services to producers across the South Texas region. Fair pricing, timely payments, and relationships built on trust.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Contact Us
+          </a>
+          <a href="#services" class="btn btn-outline">Our Services</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-num">15+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">500+</div>
+              <div class="stat-label">Wells Serviced</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">24/7</div>
+              <div class="stat-label">Operations</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">Commitment</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="why-grid">
+      <div>
+        <div class="section-head" style="text-align:left;margin:0 0 32px">
+          <div class="line" style="margin:0 0 18px"></div>
+          <h2>Built on Handshakes &amp; Fair Deals</h2>
+          <p>Synergy Crude, LLC is a South Texas-based crude oil marketing company headquartered in Yoakum, TX. We work directly with producers to purchase crude oil at competitive market prices with reliable, on-time payments.</p>
+        </div>
+        <div class="why-list">
+          <div class="why-item">
+            <div class="why-num">1</div>
+            <div>
+              <h4>Direct Purchasing</h4>
+              <p>We buy crude oil directly from producers across the South Texas region, cutting out unnecessary middlemen.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">2</div>
+            <div>
+              <h4>Competitive Pricing</h4>
+              <p>Market-driven pricing that reflects current conditions. We stay transparent so you always know where you stand.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">3</div>
+            <div>
+              <h4>Timely Payments</h4>
+              <p>Producers count on us because we pay on time, every time. Cash flow matters and we respect that.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">4</div>
+            <div>
+              <h4>Integrated Transport</h4>
+              <p>Through our sister company Synergy Transfer, we handle the logistics so you don't have to.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-img">
+        <div class="why-img-stat">
+          <div class="dot" style="background:var(--red)"></div>
+          <span>Crude Oil Purchasing</span>
+        </div>
+        <div class="why-img-stat">
+          <div class="dot" style="background:#2D8E3F"></div>
+          <span>Transportation &amp; Logistics</span>
+        </div>
+        <div class="why-img-stat">
+          <div class="dot" style="background:#2563EB"></div>
+          <span>Producer Relationships</span>
+        </div>
+        <div class="why-img-stat">
+          <div class="dot" style="background:#D97706"></div>
+          <span>Market Analysis &amp; Pricing</span>
+        </div>
+        <div style="text-align:center;padding:24px 0 8px">
+          <div style="font-family:var(--font-serif);font-size:28px;font-weight:700;color:var(--red)">Yoakum, TX</div>
+          <div style="font-size:13px;color:var(--gray-500);margin-top:4px">South Texas Operations</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section-alt" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="line"></div>
+      <h2>What We Do</h2>
+      <p>From wellhead to market, Synergy Crude handles every step of the crude oil marketing process.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>Crude Oil Purchasing</h3>
+        <p>We purchase crude oil directly from producers at competitive, market-driven prices. No runaround, no delays.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        <h3>Market Analysis</h3>
+        <p>Stay informed with pricing insights tied to current market conditions. We monitor indexes daily to ensure fair value.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5a1 1 0 01-1 1h-2"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <h3>Transportation</h3>
+        <p>Through Synergy Transfer, LLC, we provide reliable crude oil hauling with a fleet of experienced, DOT-compliant drivers.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h3>Producer Relations</h3>
+        <p>Long-term partnerships with oil producers across the region, built on reliability and mutual respect.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+        </div>
+        <h3>Division Orders</h3>
+        <p>We manage division orders and all documentation so the administrative side stays clean and accurate.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Compliance &amp; Safety</h3>
+        <p>Full compliance with Texas Railroad Commission regulations and DOT transportation standards across all operations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="wrap">
+    <h2>Ready to Sell Your Crude?</h2>
+    <p>Contact Dee Martin to discuss pricing and get started with Synergy Crude.</p>
+    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="line"></div>
+      <h2>Contact Us</h2>
+      <p>Reach out to discuss crude oil purchasing, pricing, or any questions about our services.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          <div>
+            <div class="label">Owner, Crude Oil Marketing</div>
+            <div class="value">Dee Martin</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <div class="label">Office</div>
+            <div class="value">3435 HWY 111 East<br>Yoakum, TX 77995</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <div>
+            <div class="label">Office Phone</div>
+            <a href="tel:3617416613" class="value">361-741-6613</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          <div>
+            <div class="label">Cell Phone</div>
+            <a href="tel:3612931742" class="value">361-293-1742</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <div>
+            <div class="label">Email</div>
+            <a href="mailto:dmartin@synergycrude.com" class="value">dmartin@synergycrude.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <form onsubmit="return handleContact(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="John" required>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Smith" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" placeholder="(361) 555-0100">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option value="">Select a topic</option>
+              <option>Crude Oil Pricing</option>
+              <option>Sell My Crude</option>
+              <option>Transportation Services</option>
+              <option>Employment</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell us about your needs..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- end page-crude -->
+
+
+<!-- ═══════════════════════════════════════
+     PAGE 2: SYNERGY TRANSFER
+     ═══════════════════════════════════════ -->
+<div class="page" id="page-transfer">
+
+<section class="transfer-hero" id="transfer">
+  <div class="wrap">
+    <h1><span>Synergy</span> Transfer, LLC</h1>
+    <p>Reliable crude oil transportation services across South Texas. DOT-compliant fleet, experienced drivers, and a commitment to safety on every load.</p>
+    <a href="#apply" class="btn btn-primary" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'});return false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+      Apply Now
+    </a>
+
+    <div class="transfer-features">
+      <div class="t-feature">
+        <div class="t-feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div>
+          <h4>DOT Compliant</h4>
+          <p>Full compliance with Federal Motor Carrier Safety Regulations on every run.</p>
+        </div>
+      </div>
+      <div class="t-feature">
+        <div class="t-feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5a1 1 0 01-1 1h-2"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <div>
+          <h4>Experienced Fleet</h4>
+          <p>Professional drivers with CDL credentials and extensive crude oil hauling experience.</p>
+        </div>
+      </div>
+      <div class="t-feature">
+        <div class="t-feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <div>
+          <h4>24/7 Dispatch</h4>
+          <p>Around-the-clock operations to meet production schedules and delivery windows.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATION FORM -->
+<section class="app-section section-alt" id="apply">
+  <div class="wrap">
+    <div class="app-container">
+      <div class="app-header">
+        <div class="line" style="margin:0 auto 18px"></div>
+        <h2>Application for Employment</h2>
+        <p>Synergy Transfer, LLC is an Equal Opportunity Employer. Complete all fields below. Incomplete applications will not be considered.</p>
+      </div>
+
+      <div class="app-notice">
+        <strong>Important:</strong> You must be 21 years old or older to apply. This application is intended for use in evaluating your qualifications for employment. False or misleading information is grounds for terminating the application process or employment. A background check and/or consumer report may be requested.
+      </div>
+
+      <form class="app-form" onsubmit="return handleApplication(event)">
+
+        <!-- PERSONAL INFORMATION -->
+        <fieldset>
+          <legend>Personal Information</legend>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name *</label>
+              <input type="text" required>
+            </div>
+            <div class="form-group">
+              <label>Middle Name</label>
+              <input type="text">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Last Name *</label>
+              <input type="text" required>
+            </div>
+            <div class="form-group">
+              <label>Date of Birth *</label>
+              <input type="date" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Street Address *</label>
+            <input type="text" required>
+          </div>
+          <div class="form-row-3">
+            <div class="form-group">
+              <label>City *</label>
+              <input type="text" required>
+            </div>
+            <div class="form-group">
+              <label>State *</label>
+              <input type="text" required>
+            </div>
+            <div class="form-group">
+              <label>Zip Code *</label>
+              <input type="text" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Telephone *</label>
+              <input type="tel" required>
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Position Desired *</label>
+              <input type="text" required>
+            </div>
+            <div class="form-group">
+              <label>Desired Salary</label>
+              <input type="text">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>On what date would you be available for work?</label>
+            <input type="date">
+          </div>
+          <div class="form-group">
+            <label>Availability</label>
+            <div class="check-group">
+              <label><input type="checkbox" value="Full-Time"> Full-Time</label>
+              <label><input type="checkbox" value="Part-Time"> Part-Time</label>
+              <label><input type="checkbox" value="Shift Work"> Shift Work</label>
+              <label><input type="checkbox" value="Temporary"> Temporary</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Have you ever worked for Synergy Transfer, LLC?</label>
+            <div class="radio-group">
+              <label><input type="radio" name="prevWork" value="yes"> Yes</label>
+              <label><input type="radio" name="prevWork" value="no"> No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Are you legally authorized to work in the United States? *</label>
+            <div class="radio-group">
+              <label><input type="radio" name="workAuth" value="yes" required> Yes</label>
+              <label><input type="radio" name="workAuth" value="no"> No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Can you travel if the job requires it?</label>
+            <div class="radio-group">
+              <label><input type="radio" name="travel" value="yes"> Yes</label>
+              <label><input type="radio" name="travel" value="no"> No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>How did you hear about us?</label>
+            <select>
+              <option value="">Select one</option>
+              <option>Advertisement</option>
+              <option>Friend</option>
+              <option>Walk-In</option>
+              <option>Relative</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <!-- EDUCATION -->
+        <fieldset>
+          <legend>Education</legend>
+          <div class="emp-block">
+            <h4>High School</h4>
+            <div class="form-row">
+              <div class="form-group"><label>School Name</label><input type="text"></div>
+              <div class="form-group"><label>City / State</label><input type="text"></div>
+            </div>
+            <div class="form-group">
+              <label>Did you graduate?</label>
+              <div class="radio-group">
+                <label><input type="radio" name="hsGrad" value="yes"> Yes</label>
+                <label><input type="radio" name="hsGrad" value="no"> No</label>
+              </div>
+            </div>
+          </div>
+          <div class="emp-block">
+            <h4>College</h4>
+            <div class="form-row">
+              <div class="form-group"><label>School Name</label><input type="text"></div>
+              <div class="form-group"><label>City / State</label><input type="text"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Did you graduate?</label>
+                <div class="radio-group">
+                  <label><input type="radio" name="collGrad" value="yes"> Yes</label>
+                  <label><input type="radio" name="collGrad" value="no"> No</label>
+                </div>
+              </div>
+              <div class="form-group"><label>Degree / Major</label><input type="text"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Current Certifications / Licenses Held</label>
+            <input type="text" placeholder="CDL Class A, HAZMAT, Tanker, etc.">
+          </div>
+        </fieldset>
+
+        <!-- EMPLOYMENT HISTORY -->
+        <fieldset>
+          <legend>Employment History</legend>
+          <p style="font-size:13px;color:var(--gray-700);margin-bottom:16px">Start with your present or most recent job. Include the last 10 years of employment.</p>
+
+          <div class="emp-block">
+            <h4>Current / Most Recent Employer</h4>
+            <div class="form-row">
+              <div class="form-group"><label>Employer Name</label><input type="text"></div>
+              <div class="form-group"><label>Phone</label><input type="tel"></div>
+            </div>
+            <div class="form-group"><label>Address</label><input type="text"></div>
+            <div class="form-row">
+              <div class="form-group"><label>Position Held</label><input type="text"></div>
+              <div class="form-group"><label>Supervisor</label><input type="text"></div>
+            </div>
+            <div class="form-row-3">
+              <div class="form-group"><label>Start Date</label><input type="text" placeholder="MM/YYYY"></div>
+              <div class="form-group"><label>End Date</label><input type="text" placeholder="MM/YYYY or Present"></div>
+              <div class="form-group"><label>Ending Salary</label><input type="text"></div>
+            </div>
+            <div class="form-group"><label>Reason for Leaving</label><input type="text"></div>
+            <div class="form-group">
+              <label>May we contact this employer?</label>
+              <div class="radio-group">
+                <label><input type="radio" name="contact1" value="yes"> Yes</label>
+                <label><input type="radio" name="contact1" value="no"> No</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="emp-block">
+            <h4>Previous Employer</h4>
+            <div class="form-row">
+              <div class="form-group"><label>Employer Name</label><input type="text"></div>
+              <div class="form-group"><label>Phone</label><input type="tel"></div>
+            </div>
+            <div class="form-group"><label>Address</label><input type="text"></div>
+            <div class="form-row">
+              <div class="form-group"><label>Position Held</label><input type="text"></div>
+              <div class="form-group"><label>Supervisor</label><input type="text"></div>
+            </div>
+            <div class="form-row-3">
+              <div class="form-group"><label>Start Date</label><input type="text" placeholder="MM/YYYY"></div>
+              <div class="form-group"><label>End Date</label><input type="text" placeholder="MM/YYYY"></div>
+              <div class="form-group"><label>Ending Salary</label><input type="text"></div>
+            </div>
+            <div class="form-group"><label>Reason for Leaving</label><input type="text"></div>
+            <div class="form-group">
+              <label>May we contact this employer?</label>
+              <div class="radio-group">
+                <label><input type="radio" name="contact2" value="yes"> Yes</label>
+                <label><input type="radio" name="contact2" value="no"> No</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="emp-block">
+            <h4>Previous Employer</h4>
+            <div class="form-row">
+              <div class="form-group"><label>Employer Name</label><input type="text"></div>
+              <div class="form-group"><label>Phone</label><input type="tel"></div>
+            </div>
+            <div class="form-group"><label>Address</label><input type="text"></div>
+            <div class="form-row">
+              <div class="form-group"><label>Position Held</label><input type="text"></div>
+              <div class="form-group"><label>Supervisor</label><input type="text"></div>
+            </div>
+            <div class="form-row-3">
+              <div class="form-group"><label>Start Date</label><input type="text" placeholder="MM/YYYY"></div>
+              <div class="form-group"><label>End Date</label><input type="text" placeholder="MM/YYYY"></div>
+              <div class="form-group"><label>Ending Salary</label><input type="text"></div>
+            </div>
+            <div class="form-group"><label>Reason for Leaving</label><input type="text"></div>
+          </div>
+        </fieldset>
+
+        <!-- DRIVING QUALIFICATIONS -->
+        <fieldset>
+          <legend>Driving Qualifications</legend>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Driver's License Number *</label>
+              <input type="text" required>
+            </div>
+            <div class="form-group">
+              <label>State Issued *</label>
+              <input type="text" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>License Type / Class *</label>
+              <select required>
+                <option value="">Select</option>
+                <option>Class A CDL</option>
+                <option>Class B CDL</option>
+                <option>Class C</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Expiration Date *</label>
+              <input type="date" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Endorsements (check all that apply)</label>
+            <div class="check-group">
+              <label><input type="checkbox" value="Tanker"> Tanker (N)</label>
+              <label><input type="checkbox" value="HAZMAT"> HAZMAT (H)</label>
+              <label><input type="checkbox" value="Doubles/Triples"> Doubles/Triples (T)</label>
+              <label><input type="checkbox" value="Passenger"> Passenger (P)</label>
+            </div>
+          </div>
+
+          <p style="font-size:14px;font-weight:600;margin:20px 0 12px">Driving Experience</p>
+          <div class="emp-block">
+            <div class="form-row-3">
+              <div class="form-group"><label>Equipment Type</label><input type="text" placeholder="e.g. Tractor Semi-Trailer"></div>
+              <div class="form-group"><label>Years Experience</label><input type="text"></div>
+              <div class="form-group"><label>Approx. Miles</label><input type="text"></div>
+            </div>
+          </div>
+          <div class="emp-block">
+            <div class="form-row-3">
+              <div class="form-group"><label>Equipment Type</label><input type="text" placeholder="e.g. Tanker"></div>
+              <div class="form-group"><label>Years Experience</label><input type="text"></div>
+              <div class="form-group"><label>Approx. Miles</label><input type="text"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Have you ever been denied a license, permit, or privilege to operate a motor vehicle?</label>
+            <div class="radio-group">
+              <label><input type="radio" name="denied" value="yes"> Yes</label>
+              <label><input type="radio" name="denied" value="no"> No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Has any license ever been suspended or revoked?</label>
+            <div class="radio-group">
+              <label><input type="radio" name="suspended" value="yes"> Yes</label>
+              <label><input type="radio" name="suspended" value="no"> No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>If yes to either, please explain</label>
+            <textarea rows="3"></textarea>
+          </div>
+
+          <p style="font-size:14px;font-weight:600;margin:20px 0 12px">Accident Record (Past 3 Years)</p>
+          <div class="emp-block">
+            <div class="form-row">
+              <div class="form-group"><label>Date</label><input type="text" placeholder="MM/DD/YYYY"></div>
+              <div class="form-group"><label>Nature of Accident</label><input type="text"></div>
+            </div>
+            <div class="form-group">
+              <label>Were there injuries or fatalities?</label>
+              <div class="radio-group">
+                <label><input type="radio" name="acc1" value="yes"> Yes</label>
+                <label><input type="radio" name="acc1" value="no"> No</label>
+                <label><input type="radio" name="acc1" value="na"> N/A — No Accidents</label>
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size:14px;font-weight:600;margin:20px 0 12px">Traffic Violations (Past 3 Years)</p>
+          <div class="emp-block">
+            <div class="form-row-3">
+              <div class="form-group"><label>Date</label><input type="text" placeholder="MM/YYYY"></div>
+              <div class="form-group"><label>Violation</label><input type="text"></div>
+              <div class="form-group"><label>State</label><input type="text"></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- REFERENCES -->
+        <fieldset>
+          <legend>References</legend>
+          <p style="font-size:13px;color:var(--gray-700);margin-bottom:16px">Name only those persons familiar with your work capabilities. Do not list relatives.</p>
+          <div class="ref-block">
+            <h4>Reference 1</h4>
+            <div class="form-row">
+              <div class="form-group"><label>Name</label><input type="text"></div>
+              <div class="form-group"><label>Phone</label><input type="tel"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Company</label><input type="text"></div>
+              <div class="form-group"><label>Relationship</label><input type="text"></div>
+            </div>
+          </div>
+          <div class="ref-block">
+            <h4>Reference 2</h4>
+            <div class="form-row">
+              <div class="form-group"><label>Name</label><input type="text"></div>
+              <div class="form-group"><label>Phone</label><input type="tel"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Company</label><input type="text"></div>
+              <div class="form-group"><label>Relationship</label><input type="text"></div>
+            </div>
+          </div>
+          <div class="ref-block">
+            <h4>Reference 3</h4>
+            <div class="form-row">
+              <div class="form-group"><label>Name</label><input type="text"></div>
+              <div class="form-group"><label>Phone</label><input type="tel"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Company</label><input type="text"></div>
+              <div class="form-group"><label>Relationship</label><input type="text"></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- CONSENT -->
+        <div class="app-consent">
+          <label>
+            <input type="checkbox" required>
+            <span>I certify that answers given herein are true and complete to the best of my knowledge. I authorize investigation of all statements contained in this application. I understand that false or misleading information may result in termination of the application process or employment. I understand that this application is not a contract of employment and that employment is considered at-will. I understand that I may be required to pass a pre-employment physical examination and drug/alcohol screening.</span>
+          </label>
+        </div>
+
+        <button type="submit" class="app-submit">Submit Application</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</div><!-- end page-transfer -->
+
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span>Synergy</span> Crude, LLC</div>
+        <p class="footer-desc">Crude oil marketing and transportation services based in Yoakum, Texas. Serving South Texas producers with integrity.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#about" onclick="showPage('crude')">About Us</a></li>
+          <li><a href="#services" onclick="showPage('crude')">Services</a></li>
+          <li><a href="#contact" onclick="showPage('crude')">Contact</a></li>
+          <li><a href="#transfer" onclick="showPage('transfer')">Synergy Transfer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:3617416613">361-741-6613</a></li>
+          <li><a href="tel:3612931742">361-293-1742</a></li>
+          <li><a href="mailto:dmartin@synergycrude.com">dmartin@synergycrude.com</a></li>
+          <li>Yoakum, TX 77995</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Synergy Crude, LLC. All rights reserved.</span>
+      <span>Equal Opportunity Employer</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function showPage(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+page).classList.add('active');
+  // Update nav active state
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  if(page==='transfer'){
+    document.querySelector('.nav-links a[href="#transfer"]').classList.add('active');
+  }else{
+    document.querySelector('.nav-links a[href="#home"]').classList.add('active');
+  }
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMenu(){
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+function handleContact(e){
+  e.preventDefault();
+  alert('Thank you for your message. We will be in touch shortly.');
+  e.target.reset();
+  return false;
+}
+function handleApplication(e){
+  e.preventDefault();
+  alert('Thank you for your application. Synergy Transfer, LLC will review your information and contact you.');
+  e.target.reset();
+  window.scrollTo({top:0,behavior:'smooth'});
+  return false;
+}
+// Close mobile menu on resize
+window.addEventListener('resize',()=>{if(window.innerWidth>900)closeMenu()});
+</script>
+
+</body>
+</html>
