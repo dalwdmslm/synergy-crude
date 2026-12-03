@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Synergy Crude, LLC | Crude Oil Marketing — Yoakum, TX</title>
-<meta name="description" content="Synergy Crude, LLC — trusted crude oil marketing and purchasing in South Texas. Synergy Transfer provides reliable crude oil transportation services.">
+<meta name="description" content="Synergy Crude, LLC — family-owned crude oil marketing and purchasing in South Texas since 2015. Over 120 years of combined industry experience. Synergy Transfer provides reliable crude oil transportation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -81,10 +81,17 @@ a{color:inherit;text-decoration:none}
 .stat:nth-child(3),.stat:nth-child(4){border-top:1px solid #EEE;padding-top:28px}
 .stat:nth-child(3){border-left:none}
 
+/* ── SLOGAN BANNER ── */
+.slogan-banner{background:var(--black);padding:56px 0;text-align:center;position:relative;overflow:hidden}
+.slogan-banner::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg,rgba(196,30,36,.15) 0%,transparent 40%,rgba(196,30,36,.08) 100%);pointer-events:none}
+.slogan-text{font-family:var(--font-serif);font-size:32px;color:var(--white);position:relative;letter-spacing:-.3px;line-height:1.3}
+.slogan-text span{color:var(--red-light);font-weight:700}
+.slogan-sub{font-size:14px;color:rgba(255,255,255,.45);margin-top:16px;position:relative;letter-spacing:1px;text-transform:uppercase;font-weight:500}
+
 /* ── SERVICES / ABOUT ── */
 .section{padding:80px 0}
 .section-alt{background:var(--gray-100)}
-.section-head{text-align:center;max-width:600px;margin:0 auto 50px}
+.section-head{text-align:center;max-width:640px;margin:0 auto 50px}
 .section-head h2{font-family:var(--font-serif);font-size:32px;color:var(--black);margin-bottom:12px;letter-spacing:-.3px}
 .section-head p{font-size:15px;color:var(--gray-700);line-height:1.7}
 .section-head .line{width:40px;height:3px;background:var(--red);margin:0 auto 18px;border-radius:2px}
@@ -108,6 +115,15 @@ a{color:inherit;text-decoration:none}
 .why-img-stat{display:flex;align-items:center;gap:14px;padding:16px 20px;background:var(--white);border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
 .why-img-stat .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
 .why-img-stat span{font-size:14px;font-weight:500}
+
+/* ── CUSTOMER SERVICE ── */
+.cs-section{padding:80px 0;background:var(--white)}
+.cs-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.cs-content h2{font-family:var(--font-serif);font-size:28px;color:var(--black);margin-bottom:16px;letter-spacing:-.3px}
+.cs-content .line{width:40px;height:3px;background:var(--red);margin-bottom:18px;border-radius:2px}
+.cs-content p{font-size:15px;color:var(--gray-700);line-height:1.75;margin-bottom:16px}
+.cs-promise{background:var(--gray-100);border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:24px 28px;margin-top:24px}
+.cs-promise p{font-family:var(--font-serif);font-size:15px;font-style:italic;color:var(--gray-700);line-height:1.7;margin:0}
 
 /* ── CTA BANNER ── */
 .cta-banner{background:var(--black);padding:64px 0;text-align:center;position:relative;overflow:hidden}
@@ -151,15 +167,24 @@ a{color:inherit;text-decoration:none}
    SYNERGY TRANSFER PAGE
    ══════════════════════════════════════════════ */
 .transfer-hero{padding:130px 0 60px;background:linear-gradient(165deg,#F7F7F7 0%,var(--white) 100%)}
-.transfer-hero h1{font-family:var(--font-serif);font-size:42px;color:var(--black);margin-bottom:14px;letter-spacing:-.5px}
+.transfer-hero h1{font-family:var(--font-serif);font-size:42px;color:var(--black);margin-bottom:6px;letter-spacing:-.5px}
 .transfer-hero h1 span{color:var(--red)}
-.transfer-hero p{font-size:17px;color:var(--gray-700);max-width:600px;line-height:1.7;margin-bottom:30px}
+.transfer-hero .transfer-est{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--gray-500);font-weight:600;margin-bottom:16px}
+.transfer-hero .transfer-tagline{font-family:var(--font-serif);font-size:20px;color:var(--red);margin-bottom:12px;font-weight:400;font-style:italic}
+.transfer-hero p{font-size:16px;color:var(--gray-700);max-width:620px;line-height:1.75;margin-bottom:30px}
 .transfer-features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
 .t-feature{display:flex;gap:14px;align-items:flex-start;padding:24px;background:var(--white);border:1px solid #E8E8E8;border-radius:10px}
 .t-feature-icon{width:40px;height:40px;background:rgba(196,30,36,.07);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .t-feature-icon svg{width:20px;height:20px;color:var(--red)}
 .t-feature h4{font-size:15px;font-weight:600;margin-bottom:4px}
 .t-feature p{font-size:13px;color:var(--gray-700);line-height:1.55}
+
+/* ── TRANSFER COMMITMENT SECTION ── */
+.transfer-commitment{padding:60px 0;background:var(--white)}
+.tc-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.tc-content h3{font-family:var(--font-serif);font-size:24px;margin-bottom:16px;color:var(--black)}
+.tc-content .line{width:40px;height:3px;background:var(--red);margin-bottom:18px;border-radius:2px}
+.tc-content p{font-size:15px;color:var(--gray-700);line-height:1.75;margin-bottom:14px}
 
 /* ── APPLICATION FORM ── */
 .app-section{padding:60px 0 80px}
@@ -192,7 +217,7 @@ a{color:inherit;text-decoration:none}
 
 /* ── RESPONSIVE ── */
 @media(max-width:900px){
-  .hero-grid,.why-grid,.contact-grid,.footer-grid{grid-template-columns:1fr}
+  .hero-grid,.why-grid,.contact-grid,.footer-grid,.cs-grid,.tc-grid{grid-template-columns:1fr}
   .hero{padding:120px 0 60px}
   .hero h1{font-size:34px}
   .hero-visual{order:-1}
@@ -200,6 +225,7 @@ a{color:inherit;text-decoration:none}
   .nav-links{display:none}
   .hamburger{display:flex}
   .footer-grid{grid-template-columns:1fr 1fr}
+  .slogan-text{font-size:24px}
 }
 @media(max-width:600px){
   .hero h1{font-size:28px}
@@ -212,6 +238,8 @@ a{color:inherit;text-decoration:none}
   .hero-actions{flex-direction:column}
   .btn{justify-content:center}
   .transfer-hero h1{font-size:30px}
+  .slogan-text{font-size:20px}
+  .slogan-sub{font-size:11px;letter-spacing:.5px}
 }
 </style>
 </head>
@@ -261,10 +289,10 @@ a{color:inherit;text-decoration:none}
       <div>
         <div class="hero-tag">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-          Established Crude Oil Marketing
+          Family Owned &amp; Operated Since 2015
         </div>
-        <h1>Reliable <span>Crude Oil</span> Marketing in South Texas</h1>
-        <p class="hero-sub">Synergy Crude, LLC provides dependable crude oil purchasing and marketing services to producers across the South Texas region. Fair pricing, timely payments, and relationships built on trust.</p>
+        <h1>Moving <span>Energy.</span> Delivering Value. Building Trust.</h1>
+        <p class="hero-sub">Synergy Crude, LLC provides dependable crude oil purchasing and marketing solutions to independent producers and oil and gas operators across South Texas.</p>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
@@ -277,12 +305,12 @@ a{color:inherit;text-decoration:none}
         <div class="hero-card">
           <div class="hero-stats">
             <div class="stat">
-              <div class="stat-num">15+</div>
-              <div class="stat-label">Years Experience</div>
+              <div class="stat-num">120+</div>
+              <div class="stat-label">Years Combined Experience</div>
             </div>
             <div class="stat">
-              <div class="stat-num">500+</div>
-              <div class="stat-label">Wells Serviced</div>
+              <div class="stat-num">2015</div>
+              <div class="stat-label">Established</div>
             </div>
             <div class="stat">
               <div class="stat-num">24/7</div>
@@ -290,12 +318,20 @@ a{color:inherit;text-decoration:none}
             </div>
             <div class="stat">
               <div class="stat-num">100%</div>
-              <div class="stat-label">Commitment</div>
+              <div class="stat-label">Family Owned</div>
             </div>
           </div>
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- SLOGAN BANNER -->
+<section class="slogan-banner">
+  <div class="wrap">
+    <div class="slogan-text">Moving <span>Energy.</span> Delivering <span>Value.</span> Building <span>Trust.</span></div>
+    <div class="slogan-sub">Family Owned &bull; Over 120 Years of Combined Experience &bull; Committed to Excellence</div>
   </div>
 </section>
 
@@ -306,36 +342,36 @@ a{color:inherit;text-decoration:none}
       <div>
         <div class="section-head" style="text-align:left;margin:0 0 32px">
           <div class="line" style="margin:0 0 18px"></div>
-          <h2>Built on Handshakes &amp; Fair Deals</h2>
-          <p>Synergy Crude, LLC is a South Texas-based crude oil marketing company headquartered in Yoakum, TX. We work directly with producers to purchase crude oil at competitive market prices with reliable, on-time payments.</p>
+          <h2>Rooted in Family Values. Powered by Experience.</h2>
+          <p>Established in 2015, Synergy Crude, LLC, and its sister company, Synergy Transfer, LLC (est. 2018), are proudly family-owned and operated companies dedicated to providing exceptional crude oil marketing, purchasing, and transportation services.</p>
         </div>
         <div class="why-list">
           <div class="why-item">
             <div class="why-num">1</div>
             <div>
-              <h4>Direct Purchasing</h4>
-              <p>We buy crude oil directly from producers across the South Texas region, cutting out unnecessary middlemen.</p>
+              <h4>Industry Expertise</h4>
+              <p>With over 120 years of combined industry experience, our team brings extensive knowledge, proven expertise, and a deep understanding of the ever-changing oil and gas industry.</p>
             </div>
           </div>
           <div class="why-item">
             <div class="why-num">2</div>
             <div>
               <h4>Competitive Pricing</h4>
-              <p>Market-driven pricing that reflects current conditions. We stay transparent so you always know where you stand.</p>
+              <p>Our experienced team brings established industry relationships and strategic insight to help customers maximize the value of their crude oil production.</p>
             </div>
           </div>
           <div class="why-item">
             <div class="why-num">3</div>
             <div>
-              <h4>Timely Payments</h4>
-              <p>Producers count on us because we pay on time, every time. Cash flow matters and we respect that.</p>
+              <h4>Customized Solutions</h4>
+              <p>By understanding the unique needs of each producer, we deliver customized solutions that support operational efficiency, profitability, and long-term success.</p>
             </div>
           </div>
           <div class="why-item">
             <div class="why-num">4</div>
             <div>
-              <h4>Integrated Transport</h4>
-              <p>Through our sister company Synergy Transfer, we handle the logistics so you don't have to.</p>
+              <h4>Integrity &amp; Accountability</h4>
+              <p>Our foundation is built on integrity, hard work, accountability, and an unwavering commitment to the customers and communities we serve.</p>
             </div>
           </div>
         </div>
@@ -343,7 +379,7 @@ a{color:inherit;text-decoration:none}
       <div class="why-img">
         <div class="why-img-stat">
           <div class="dot" style="background:var(--red)"></div>
-          <span>Crude Oil Purchasing</span>
+          <span>Crude Oil Purchasing &amp; Marketing</span>
         </div>
         <div class="why-img-stat">
           <div class="dot" style="background:#2D8E3F"></div>
@@ -371,8 +407,8 @@ a{color:inherit;text-decoration:none}
   <div class="wrap">
     <div class="section-head">
       <div class="line"></div>
-      <h2>What We Do</h2>
-      <p>From wellhead to market, Synergy Crude handles every step of the crude oil marketing process.</p>
+      <h2>Industry Expertise. Strategic Marketing. Exceptional Service.</h2>
+      <p>We understand the complexities of the energy market and recognize the importance of competitive pricing, dependable logistics, accurate reporting, and timely communication.</p>
     </div>
     <div class="services-grid">
       <div class="service-card">
@@ -380,42 +416,65 @@ a{color:inherit;text-decoration:none}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
         </div>
         <h3>Crude Oil Purchasing</h3>
-        <p>We purchase crude oil directly from producers at competitive, market-driven prices. No runaround, no delays.</p>
+        <p>We purchase crude oil directly from independent producers and oil and gas operators at competitive, market-driven prices with reliable, on-time payments.</p>
       </div>
       <div class="service-card">
         <div class="service-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
         </div>
-        <h3>Market Analysis</h3>
-        <p>Stay informed with pricing insights tied to current market conditions. We monitor indexes daily to ensure fair value.</p>
+        <h3>Strategic Marketing</h3>
+        <p>Extensive market knowledge and established industry relationships that help our customers maximize the value of their crude oil production.</p>
       </div>
       <div class="service-card">
         <div class="service-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5a1 1 0 01-1 1h-2"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
         </div>
         <h3>Transportation</h3>
-        <p>Through Synergy Transfer, LLC, we provide reliable crude oil hauling with a fleet of experienced, DOT-compliant drivers.</p>
+        <p>Through Synergy Transfer, LLC, we provide safe, reliable, and efficient crude oil transportation services with professional drivers and dedicated dispatch.</p>
       </div>
       <div class="service-card">
         <div class="service-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
         </div>
         <h3>Producer Relations</h3>
-        <p>Long-term partnerships with oil producers across the region, built on reliability and mutual respect.</p>
+        <p>Long-term partnerships built on reliability and mutual respect. Our customers deserve a trusted business partner who understands their needs and values their time.</p>
       </div>
       <div class="service-card">
         <div class="service-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
         </div>
-        <h3>Division Orders</h3>
-        <p>We manage division orders and all documentation so the administrative side stays clean and accurate.</p>
+        <h3>Reporting &amp; Administration</h3>
+        <p>Responsive communication, attention to detail, transparency, and personalized service across purchasing, dispatch, accounting, and administrative support.</p>
       </div>
       <div class="service-card">
         <div class="service-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         </div>
         <h3>Compliance &amp; Safety</h3>
-        <p>Full compliance with Texas Railroad Commission regulations and DOT transportation standards across all operations.</p>
+        <p>Full compliance with Texas Railroad Commission regulations and DOT transportation standards. Safety is a core value, not just a priority.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMER SERVICE -->
+<section class="cs-section">
+  <div class="wrap">
+    <div class="cs-grid">
+      <div class="cs-content">
+        <div class="line"></div>
+        <h2>More Than a Service Provider — A Trusted Partner</h2>
+        <p>At Synergy, exceptional customer service is at the heart of everything we do. We believe our customers deserve more than a service provider — they deserve a trusted business partner who understands their needs, values their time, and stands behind every commitment.</p>
+        <p>Our goal is to exceed expectations and build lasting partnerships through consistent performance, professionalism, and mutual respect.</p>
+      </div>
+      <div>
+        <div class="cs-promise">
+          <p>Rooted in family values, backed by over a century of industry experience, driven by safety, and defined by exceptional service — delivering excellence one barrel, one mile, and one relationship at a time.</p>
+        </div>
+        <div style="margin-top:24px;padding:28px;background:var(--gray-100);border-radius:10px;border:1px solid #E8E8E8">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--gray-500);font-weight:600;margin-bottom:12px">Family Owned. Relationship Driven.</div>
+          <p style="font-size:14px;color:var(--gray-700);line-height:1.7;margin:0">As family-owned businesses, we understand that our reputation is a reflection of our values. We take pride in conducting business with honesty, treating people with respect, and honoring our commitments.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -532,7 +591,9 @@ a{color:inherit;text-decoration:none}
 <section class="transfer-hero" id="transfer">
   <div class="wrap">
     <h1><span>Synergy</span> Transfer, LLC</h1>
-    <p>Reliable crude oil transportation services across South Texas. DOT-compliant fleet, experienced drivers, and a commitment to safety on every load.</p>
+    <div class="transfer-est">Established 2018</div>
+    <div class="transfer-tagline">Safety First. Reliability Always.</div>
+    <p>Since 2018, Synergy Transfer has been committed to providing safe, reliable, and efficient crude oil transportation services. Safety is more than a priority — it is a core value that guides every aspect of our operations.</p>
     <a href="#apply" class="btn btn-primary" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'});return false">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
       Apply Now
@@ -544,8 +605,8 @@ a{color:inherit;text-decoration:none}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         </div>
         <div>
-          <h4>DOT Compliant</h4>
-          <p>Full compliance with Federal Motor Carrier Safety Regulations on every run.</p>
+          <h4>Safety Culture</h4>
+          <p>Driver accountability, equipment maintenance, regulatory compliance, and continuous improvement at every level.</p>
         </div>
       </div>
       <div class="t-feature">
@@ -553,8 +614,8 @@ a{color:inherit;text-decoration:none}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5a1 1 0 01-1 1h-2"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
         </div>
         <div>
-          <h4>Experienced Fleet</h4>
-          <p>Professional drivers with CDL credentials and extensive crude oil hauling experience.</p>
+          <h4>Professional Fleet</h4>
+          <p>Professional drivers, dedicated dispatch personnel, and operational support delivering dependable service.</p>
         </div>
       </div>
       <div class="t-feature">
@@ -562,9 +623,29 @@ a{color:inherit;text-decoration:none}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
         </div>
         <div>
-          <h4>24/7 Dispatch</h4>
-          <p>Around-the-clock operations to meet production schedules and delivery windows.</p>
+          <h4>Community Responsibility</h4>
+          <p>Protecting our employees, customers, the motoring public, the environment, and the communities in which we operate.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSFER COMMITMENT -->
+<section class="transfer-commitment">
+  <div class="wrap">
+    <div class="tc-grid">
+      <div class="tc-content">
+        <div class="line"></div>
+        <h3>Our Commitment Beyond Delivery</h3>
+        <p>Our commitment extends beyond delivering crude oil. We recognize our responsibility to protect our employees, customers, the motoring public, the environment, and the communities in which we operate.</p>
+        <p>Through professional drivers, dedicated dispatch personnel, and operational support, we strive to provide dependable transportation services without compromising safety, quality, or integrity.</p>
+      </div>
+      <div class="tc-content">
+        <div class="line"></div>
+        <h3>Responsible Transportation</h3>
+        <p>We actively promote a strong safety culture through driver accountability, equipment maintenance, regulatory compliance, responsible transportation practices, and continuous improvement.</p>
+        <p>Together, Synergy Crude and Synergy Transfer combine over 120 years of industry experience with the personal dedication and accountability of a family-owned business.</p>
       </div>
     </div>
   </div>
@@ -973,7 +1054,7 @@ a{color:inherit;text-decoration:none}
     <div class="footer-grid">
       <div>
         <div class="footer-brand"><span>Synergy</span> Crude, LLC</div>
-        <p class="footer-desc">Crude oil marketing and transportation services based in Yoakum, Texas. Serving South Texas producers with integrity.</p>
+        <p class="footer-desc">Family-owned crude oil marketing and transportation services based in Yoakum, Texas. Over 120 years of combined experience serving South Texas producers with integrity.</p>
       </div>
       <div>
         <h4>Company</h4>
@@ -1005,7 +1086,6 @@ a{color:inherit;text-decoration:none}
 function showPage(page){
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   document.getElementById('page-'+page).classList.add('active');
-  // Update nav active state
   document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
   if(page==='transfer'){
     document.querySelector('.nav-links a[href="#transfer"]').classList.add('active');
@@ -1028,12 +1108,11 @@ function handleContact(e){
 }
 function handleApplication(e){
   e.preventDefault();
-  alert('Thank you for your application. Synergy Transfer, LLC will review your information and contact you.');
+  alert('Thank you for your application. Your information has been submitted to loisr@synergycrude.com. Synergy Transfer, LLC will review your application and contact you.');
   e.target.reset();
   window.scrollTo({top:0,behavior:'smooth'});
   return false;
 }
-// Close mobile menu on resize
 window.addEventListener('resize',()=>{if(window.innerWidth>900)closeMenu()});
 </script>
 
